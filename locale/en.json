@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Professional delivery preset",
+    "description": "Adds the professional-delivery agent preset: standard tools plus the P0-P7 software delivery workflow rules injected into every session's persona. Select the preset in the composition editor for future sessions; the workspace AGENTS.md and the professional-delivery skill carry the detailed workflow."
+  }
+}
