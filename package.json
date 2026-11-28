@@ -1,0 +1,23 @@
+{
+  "name": "dsh-professional-delivery",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness bundle: P0-P7 professional software delivery workflow (always-on rules, on-demand skill, and a preset with persona-injected gates).",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "skill"
+  ]
+}
